@@ -2,7 +2,7 @@
 (() => {
   /* ======== EDIT HERE ======== */
   // WhatsApp number with country code, digits only (e.g. 919876543210)
-  const WHATSAPP = "910000000000";
+  const WHATSAPP = "+916381532986";
 
   // Gallery: file in /images, category (sarees | salwars | kids), caption
   const PHOTOS = [
